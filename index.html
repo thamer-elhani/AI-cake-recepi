@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cake Recipe AI</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1 style="margin:0 0 12px 0">Cake Recipe AI</h1>
+
+        <div class="panel">
+            <div class="left card">
+                <h3 style="margin-top:0">Upload</h3>
+                <label>
+                    <div class="small">Image</div>
+                    <input type="file" id="image_upload" accept="image/*">
+                    <img id="image_preview" class="preview" src="" alt="" style="display:none">
+                </label>
+
+                <!--<label>
+                    <div class="small">Description / prompt</div>
+                    <textarea id="request_content" rows="5" placeholder="e.g. A two-layer chocolate cake with raspberries and whipped cream"></textarea>
+                </label>-->
+
+                <div class="controls">
+                    <button id="send_content">Send</button>
+                    <div id="sending_indicator" style="display:none" class="spinner" title="Sending"></div>
+                    <div class="meta">click here to send your cake image.</div>
+                </div>
+            </div>
+
+            <div class="right">
+                <div class="card">
+                    <div class="response-title">
+                        <div>
+                            <h3 style="margin:0">Response</h3>
+                            <div class="meta">AI output will appear here</div>
+                        </div>
+                        <div class="controls-right">
+                            <button id="copy_response" class="copy-btn" title="Copy response">Copy</button>
+                        </div>
+                    </div>
+
+                    <div id="response_content" class="response-body" aria-live="polite">No response yet</div>
+
+                    <details>
+                        <summary class="small">Raw JSON</summary>
+                        <pre id="raw_json" class="small" style="white-space:pre-wrap;margin:8px 0"></pre>
+                    </details>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
